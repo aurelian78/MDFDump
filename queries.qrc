@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/queries">
+        <file alias="select-tables.sql">select-tables.sql</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,1 @@
+An application which dumps a database from a SQL Server as CSV files
