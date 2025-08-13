@@ -8,3 +8,5 @@ SOURCES += \
     $$PWD/CsvUnescapeField.cpp \
     $$PWD/CsvWriter.cpp
 
+INCLUDEPATH += $$PWD
+
